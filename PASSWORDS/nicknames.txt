@@ -19,3 +19,5 @@ purediamond
 dudebus
 juliamur
 samurai
+ufimec
+ufimecvitek
