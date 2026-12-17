@@ -934279,7 +934279,8 @@ idcard
 idcbkqng
 idcdckrt
 idcds
-idcerogidgorets
+idcerog
+idgorets
 idchjrn
 idchrizo
 idcjscn
